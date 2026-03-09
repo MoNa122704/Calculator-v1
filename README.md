@@ -18,3 +18,13 @@ C++ using the standard library
 
 ## Author
 Created as my first software project while learning C++ and software development.
+
+## How to Run
+
+1. Compile the program
+
+g++ Calculator.cpp -o calculator
+
+2. Run the executable
+
+./calculator
